@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Gilmar Silva Santos, Arquiteto de Software e Engenheiro Full-Stack">
+  <style>
+    .s{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}.m{font-family:'JetBrains Mono',Consolas,Menlo,monospace}
+    .a{opacity:0;animation:up .8s cubic-bezier(.22,1,.36,1) forwards}
+    .d1{animation-delay:.1s}.d2{animation-delay:.3s}.d3{animation-delay:.5s}.d4{animation-delay:.7s}
+    @keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+    .p{animation:pulse 2s ease-in-out infinite}@keyframes pulse{50%{opacity:.25}}
+    .h{animation:float 9s ease-in-out infinite alternate}@keyframes float{from{transform:translate(0,0)}to{transform:translate(-260px,60px)}}
+    .l{animation:run 5s linear infinite}@keyframes run{from{transform:translateX(-240px)}to{transform:translateX(1200px)}}
+    @media (prefers-reduced-motion:reduce){.a{opacity:1;animation:none}.p,.l,.h{animation:none}}
+  </style>
+  <defs>
+    <pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".045"/></pattern>
+    <linearGradient id="f"><stop offset="0" stop-color="#34d399" stop-opacity="0"/><stop offset="1" stop-color="#34d399"/></linearGradient>
+    <clipPath id="c"><rect width="1200" height="320" rx="16"/></clipPath>
+    <radialGradient id="r"><stop offset="0" stop-color="#34d399" stop-opacity=".16"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient>
+    <clipPath id="t0"><rect x="64" y="234" height="32" width="0"><animate attributeName="width" values="0;311;311;0;0" keyTimes="0;0.13;0.28;0.333;1" dur="12s" begin="0s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="t1"><rect x="64" y="234" height="32" width="0"><animate attributeName="width" values="0;355;355;0;0" keyTimes="0;0.13;0.28;0.333;1" dur="12s" begin="4s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="t2"><rect x="64" y="234" height="32" width="0"><animate attributeName="width" values="0;344;344;0;0" keyTimes="0;0.13;0.28;0.333;1" dur="12s" begin="8s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="320" fill="#0A0A0C"/><rect width="1200" height="320" fill="url(#g)"/>
+    <circle class="h" cx="1000" cy="80" r="260" fill="url(#r)"/>
+    <rect class="l" y="317" width="240" height="3" fill="url(#f)"/>
+    <text class="m a d1" x="64" y="76" font-size="18" fill="#34d399">GS_</text>
+    <text class="s a d2" x="62" y="150" font-size="56" font-weight="700" fill="#EDEDED">Gilmar Silva Santos</text>
+    <text class="s a d3" x="64" y="196" font-size="26" fill="#8A8F98">Arquiteto de Software &amp; Engenheiro Full-Stack</text>
+    <text class="m" x="64" y="256" font-size="18" fill="#EDEDED" clip-path="url(#t0)" textLength="305">ERPs em produção há 15+ anos</text>
+    <text class="m" x="64" y="256" font-size="18" fill="#EDEDED" clip-path="url(#t1)" textLength="349">APIs fiscais: NF-e, NFC-e, NFS-e</text>
+    <text class="m" x="64" y="256" font-size="18" fill="#EDEDED" clip-path="url(#t2)" textLength="338">modernização gradual de legados</text>
+    <g class="a d4"><rect x="796" y="118" width="340" height="164" rx="12" fill="#121216" stroke="#ffffff" stroke-opacity=".1"/>
+      <text class="m a" style="animation-delay:1.00s" x="820" y="148" font-size="15" fill="#EDEDED"><tspan fill="#34d399">@Service</tspan></text>
+      <text class="m a" style="animation-delay:1.45s" x="820" y="171" font-size="15" fill="#EDEDED"><tspan fill="#8A8F98">class</tspan> NfseEmissor {</text>
+      <text class="m a" style="animation-delay:1.90s" x="844" y="194" font-size="15" fill="#EDEDED">assinar(<tspan fill="#34d399">certificadoA1</tspan>);</text>
+      <text class="m a" style="animation-delay:2.35s" x="844" y="217" font-size="15" fill="#EDEDED">transmitir(<tspan fill="#34d399">mTLS</tspan>);</text>
+      <text class="m a" style="animation-delay:2.80s" x="844" y="240" font-size="15" fill="#EDEDED">conciliar(retorno);</text>
+      <text class="m a" style="animation-delay:3.25s" x="820" y="263" font-size="15" fill="#EDEDED">}</text>
+    </g>
+    <g class="a d4"><rect x="862" y="56" width="274" height="36" rx="8" fill="#121216" stroke="#ffffff" stroke-opacity=".1"/><circle class="p" cx="884" cy="74" r="5" fill="#34d399"/><text class="s" x="900" y="79" font-size="14" fill="#8A8F98">Disponível para projetos remotos</text></g>
+  </g>
+</svg>
