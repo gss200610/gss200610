@@ -6,7 +6,13 @@
 <a href="mailto:gilmarss2010@gmail.com"><img src="https://img.shields.io/badge/E--mail-121216?style=for-the-badge&logo=gmail&logoColor=34d399" alt="E-mail"></a>
 </p>
 
-<p align="center"><a href="#-perfil">Perfil</a> · <a href="#-experiência">Experiência</a> · <a href="#-projetos">Projetos</a> · <a href="#-stack">Stack</a> · <a href="#-contato">Contato</a></p>
+<p align="center">
+<a href="#-perfil"><img src="assets/nav-perfil.svg" width="152" alt="Perfil"></a>
+<a href="#-experiência"><img src="assets/nav-experiencia.svg" width="152" alt="Experiência"></a>
+<a href="#-projetos"><img src="assets/nav-projetos.svg" width="152" alt="Projetos"></a>
+<a href="#-stack"><img src="assets/nav-stack.svg" width="152" alt="Stack"></a>
+<a href="#-contato"><img src="assets/nav-contato.svg" width="152" alt="Contato"></a>
+</p>
 
 ## 👤 Perfil
 

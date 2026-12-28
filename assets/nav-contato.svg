@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="152" height="44" viewBox="0 0 152 44">
+<style>.s{font:600 14px 'Segoe UI',Inter,Helvetica,Arial,sans-serif}.m{font:12px 'JetBrains Mono',Consolas,Menlo,monospace}
+.l{animation:g 5s ease-in-out 2.0s infinite}@keyframes g{0%,30%,100%{opacity:.25}15%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.l{animation:none}}</style>
+<rect x="1" y="1" width="150" height="42" rx="10" fill="#121216" stroke="#2a2a31"/>
+<rect class="l" x="46" y="40" width="60" height="2" rx="1" fill="#34d399"/>
+<g text-anchor="middle"><text x="76" y="27"><tspan class="m" fill="#34d399">05  </tspan><tspan class="s" fill="#EDEDED">Contato</tspan></text></g></svg>
